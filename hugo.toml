@@ -1,0 +1,42 @@
+baseURL = "https://theitnotes.com/"
+locale = "en-us"
+title = "theiTnotes"
+theme = "PaperMod"
+paginate = 10
+
+[params]
+  env = "production"
+  title = "theiTnotes"
+  description = "Practical IT guides on Intune, Jamf Pro, Azure AD, PowerShell, Linux, macOS and Windows Server"
+  author = "TheiTnotesguy"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+
+[menu]
+  [[menu.main]]
+    name = "Blog"
+    url = "/posts/"
+    weight = 1
+  [[menu.main]]
+    name = "Tech Docs"
+    url = "/docs/"
+    weight = 2
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 3
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[params.homeInfoParams]
+  Title = "theiTnotes"
+  Content = "Practical IT guides on Intune, Jamf Pro, Azure AD, PowerShell, Linux, macOS and Windows Server — from real-world experience."
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com"

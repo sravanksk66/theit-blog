@@ -2,8 +2,6 @@ backend:
   name: github
   repo: sravanksk66/theit-blog
   branch: main
-  base_url: https://api.netlify.com
-  auth_endpoint: auth
 
 media_folder: static/images/uploads
 public_folder: /images/uploads
